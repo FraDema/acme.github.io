@@ -2,6 +2,8 @@
 
 You can use the [editor on GitHub](https://github.com/FraDema/acme.github.io/edit/main/README.md) to maintain and preview the content for your website in Markdown files.
 
+This is my test site, built with the [Leap Day](https://github.com/pages-themes/leap-day) Jekyll theme.
+
 Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
 
 ### Markdown
@@ -26,7 +28,9 @@ Syntax highlighted code block
 [Link](url) and ![Image](src)
 ```
 
-[Test Page](https://fradema.github.io/acme.github.io/test/index.html)
+[Test Page](test/index.html)
+
+[My Bio](MyBio.md)
 
 For more details see [Basic writing and formatting syntax](https://docs.github.com/en/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax).
 
